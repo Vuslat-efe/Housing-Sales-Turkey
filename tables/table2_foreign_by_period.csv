@@ -1,0 +1,17 @@
+period,area,sales_citizen,sales_foreign,foreign_share_%
+P0: before 2017,Türkiye,107429.2,1617.9,1.5
+P1: 1M USD,Türkiye,118913.0,2198.8,1.8
+P2: 250k USD,Türkiye,124722.0,4645.4,3.6
+P3: 400k USD,Türkiye,126765.0,2764.7,2.1
+P0: before 2017,İstanbul,21391.5,496.9,2.3
+P1: 1M USD,İstanbul,20740.7,805.6,3.7
+P2: 250k USD,İstanbul,22338.0,2159.0,8.8
+P3: 400k USD,İstanbul,21508.5,1027.3,4.6
+P0: before 2017,Antalya,4741.6,492.4,9.4
+P1: 1M USD,Antalya,4672.6,460.4,9.0
+P2: 250k USD,Antalya,4733.7,926.3,16.4
+P3: 400k USD,Antalya,5573.4,923.9,14.2
+P0: before 2017,Mersin,2930.0,55.9,1.9
+P1: 1M USD,Mersin,3233.0,56.1,1.7
+P2: 250k USD,Mersin,3368.4,144.9,4.1
+P3: 400k USD,Mersin,3822.6,217.6,5.4
