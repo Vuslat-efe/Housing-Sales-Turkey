@@ -1,4 +1,4 @@
-# Who Pays and Who Buys? Housing Sales in Turkey's 81 Provinces, 2013–2026
+# How Are Homes Paid For, and Who Buys Them? Housing Sales in Turkey's 81 Provinces, 2013–2026
 
 ECON 332 Big Data Analytics, Istanbul 29 Mayıs University, Fall 2026. Final project.
 
