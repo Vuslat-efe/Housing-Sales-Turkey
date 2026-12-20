@@ -38,7 +38,7 @@ Run the notebooks in this order:
 https://colab.research.google.com/github/Vuslat-efe/Housing-Sales-Turkey/blob/main/notebooks/01_data_cleaning.ipynb,
 and run the cells from top to bottom. The first cell clones this repository, so the relative paths work.
 
-**Locally:** clone the repository, run `pip install -r requirements.txt`, open the notebooks in Jupyter from the repository folder and skip the first (Colab) cell.
+**Locally:** clone the repository and run `pip install -r requirements.txt`. The notebooks use paths from the repository folder, so in Jupyter replace the first (Colab) cell with `%cd ..` and then run the rest.
 
 ## Outputs
 | File | Content |
