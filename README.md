@@ -5,6 +5,12 @@ ECON 332 Big Data Analytics, Istanbul 29 Mayıs University, Fall 2026. Final pro
 ## Research question
 How did the financing and buyer composition of housing sales across Turkey's 81 provinces change between 2013 and 2026?
 
+After a first look at the market (total sales over time, homes sold per 1,000 people by province), it answers three sub-questions:
+
+1. How did the share of mortgaged sales in total housing sales move with mortgage interest rates?
+2. In which provinces do foreigners buy the most homes?
+3. How did home sales to foreigners change after the citizenship rule changes?
+
 The project is an exploratory data analysis (EDA). It describes patterns in official data and does not estimate causal effects.
 
 ## Data sources
@@ -49,7 +55,7 @@ and run the cells from top to bottom. The first cell clones this repository, so 
 | `figures/fig3b_share_vs_rate.png` | Mortgage share vs mortgage interest rate |
 | `figures/fig4_mortgage_share_box.png` | Mortgage share across provinces, by year |
 | `figures/fig5_top10_foreign.png` | Top 10 provinces, sales to foreigners |
-| `figures/fig6_foreign_lines.png` | Monthly sales to foreigners with rule changes |
+| `figures/fig6_foreign_yearly.png` | Yearly total sales to foreigners with rule changes |
 | `figures/fig7_foreign_share_metro.png` | Foreign share, metropolitan vs other provinces |
 | `tables/table1_sales_per_1000.csv` | Homes sold per 1,000 people, 2025 |
 | `tables/table2_mortgage_share_provinces.csv` | Highest, median and lowest province by mortgage share, each year |
